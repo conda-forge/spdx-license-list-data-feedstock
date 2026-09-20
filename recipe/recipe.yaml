@@ -1,5 +1,5 @@
 context:
-  version: 3.28.0
+  version: "3.29.0"
   build_number: 0
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/spdx/license-list-data/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 52375a91b28b5f6f3142c4b3a555086482f1e09be68c4fa7fdbf377d37afa340
+  sha256: d69195f5b11d4b84ffccd12d943e90732694d00fea42dc81fcc66f79d6cc8104
 
 build:
   number: ${{ build_number }}
